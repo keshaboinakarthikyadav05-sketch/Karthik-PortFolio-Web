@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="KKY monogram">
+  <rect width="64" height="64" rx="12" fill="#0b0c16"/>
+  <rect x="2" y="2" width="60" height="60" rx="10" fill="none" stroke="#ff4d57" stroke-opacity="0.55" stroke-width="2"/>
+  <path d="M9 19v26M18.5 19L10 32M13 29.5L19 45" fill="none" stroke="#f4f2f3" stroke-width="4.4" stroke-linecap="square" stroke-linejoin="miter"/>
+  <path d="M26.5 19v26M36 19L27.5 32M30.5 29.5L36.5 45" fill="none" stroke="#f4f2f3" stroke-width="4.4" stroke-linecap="square" stroke-linejoin="miter"/>
+  <path d="M43 19l6.5 14L56 19M49.5 33v12" fill="none" stroke="#ff4d57" stroke-width="4.4" stroke-linecap="square" stroke-linejoin="miter"/>
+</svg>

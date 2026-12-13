@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="description" content="Portfolio of Keshaboina Karthik (KKY) — Gen AI Developer building web applications and AI-powered systems.">
+<title>KKY | Keshaboina Karthik — Gen AI Developer</title>
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@600&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="loader" id="loader" aria-hidden="true">KKY</div>
+
+<header class="nav">
+  <a class="logo" href="#home" data-l aria-label="KKY home">
+    <svg class="logo__mark" width="30" height="30" viewBox="0 0 64 64" aria-hidden="true">
+      <rect width="64" height="64" rx="12" fill="#12131f"/>
+      <rect x="2" y="2" width="60" height="60" rx="10" fill="none" stroke="#ff4d57" stroke-opacity="0.65" stroke-width="2.5"/>
+      <path d="M9 19v26M18.5 19L10 32M13 29.5L19 45" fill="none" stroke="#f4f2f3" stroke-width="4.4" stroke-linecap="square" stroke-linejoin="miter"/>
+      <path d="M26.5 19v26M36 19L27.5 32M30.5 29.5L36.5 45" fill="none" stroke="#f4f2f3" stroke-width="4.4" stroke-linecap="square" stroke-linejoin="miter"/>
+      <path d="M43 19l6.5 14L56 19M49.5 33v12" fill="none" stroke="#ff4d57" stroke-width="4.4" stroke-linecap="square" stroke-linejoin="miter"/>
+    </svg>
+    <span>KKY<i></i></span>
+  </a>
+  <nav id="primaryNav" aria-label="Primary">
+    <a href="#work" data-l>Work</a>
+    <a href="#experience" data-l>Experience</a>
+    <a href="#events" data-l>Events</a>
+    <a href="#about" data-l>About</a>
+    <a href="#journey" data-l>Journey</a>
+    <a href="#contact" data-l>Contact</a>
+  </nav>
+  <div class="nav__r">
+    <button id="watch" class="link" type="button" data-l>▷ Watch it build</button>
+    <button id="motion" class="link" type="button" data-l aria-pressed="false">Motion on</button>
+    <a href="#contact" class="link talk" data-l>Let's talk ↗</a>
+    <button id="menuToggle" class="link menu-toggle" type="button" aria-expanded="false" aria-controls="primaryNav" aria-label="Toggle navigation menu">Menu</button>
+  </div>
+</header>
+
+<main id="main">
+<section id="home" class="hero">
+  <div class="hero__word" data-l aria-hidden="true">PORTFOLIO</div>
+  <figure class="hero__photo-frame" data-l>
+    <img class="hero__photo" src="assets/portrait.jpg" alt="Portrait of Keshaboina Karthik">
+  </figure>
+  <div class="hero__text">
+    <p class="kicker" data-l>Gen AI Developer<br><span>Web &amp; AI Systems</span></p>
+    <p class="hello" data-l>Hello, I'm</p>
+    <h1 data-l>KESHABOINA<br>KARTHIK<em>.</em></h1>
+    <p class="role" data-l>GEN AI DEVELOPER &amp;<br>WEB BUILDER</p>
+    <p class="intro" data-l>Gen AI developer with hands-on experience building web applications and AI-powered systems, grounded in Python, SQL, and a B.E. in Mechanical Engineering (2026).</p>
+    <a class="btn" href="#work" data-l>See my work <span>↓</span></a>
+    <p class="loc" data-l>◎ Hyderabad, Telangana</p>
+  </div>
+  <aside class="hero__side">
+    <p class="spark" data-l><b>✳</b> Practical builds.<br>Clear engineering.</p>
+    <p class="stat" data-l><b>3 <em>MO</em></b><span>Gen AI Intern<br>at Centle India</span></p>
+    <p class="stat" data-l><b>7.97</b><span>B.E. CGPA / 10<br>Vasavi College</span></p>
+    <a class="cv" href="assets/Keshaboina-Karthik-Resume.pdf" download data-l>⤓ Download CV</a>
+  </aside>
+  <p class="avail" data-l>● Open to Graduate Trainee &amp; Gen AI roles</p>
+</section>
+
+<section id="work" class="sec">
+  <p class="eyebrow" data-l>01 / Selected work</p>
+  <h2 data-l>PROJECTS BUILT TO SOLVE.</h2>
+  <div class="tools">
+    <div class="tabs" id="tabs" role="tablist" aria-label="Filter projects by category"></div>
+    <input id="search" type="search" placeholder="⌕ Search project, category, or tech..." aria-label="Search projects" data-l>
+  </div>
+  <div class="cards" id="cards"></div>
+  <button class="link all" id="all" type="button" data-l hidden></button>
+  <div class="strip">
+    <p data-l>WORKED WITH &amp;<br>BUILT ACROSS.</p>
+    <b data-l>CENTLE INDIA</b><b data-l class="thin">VASAVI COLLEGE</b><b data-l>PYTHON</b><b data-l class="thin">SQL</b><b data-l>RAG &amp; LLMS</b><b data-l class="thin">JAVASCRIPT</b><b data-l>VECTOR DB</b>
+  </div>
+</section>
+
+<section id="experience" class="sec results">
+  <div>
+    <p class="eyebrow" data-l>02 / Internship experience</p>
+    <h2 class="big" data-l>CENTLE<br><em>INDIA.</em></h2>
+    <div class="laurel" data-l><svg viewBox="0 0 40 80" aria-hidden="true"><use href="#leaf"/></svg><div><b>3<em>MO</em></b><span>GEN AI DEVELOPER INTERN</span></div><svg viewBox="0 0 40 80" aria-hidden="true" class="flip"><use href="#leaf"/></svg></div>
+    <p class="muted" data-l>Worked with the Centle India team to build websites, AI-enabled products, and retrieval pipelines for RAG-based systems.</p>
+    <a class="link" href="assets/Keshaboina-Karthik-Resume.pdf" target="_blank" rel="noopener noreferrer" data-l>See résumé ↗</a>
+  </div>
+  <ol class="wins" id="wins"></ol>
+</section>
+
+<section id="events" class="sec events">
+  <div class="events__lead">
+    <p class="eyebrow" data-l>03 / Event &amp; leadership</p>
+    <h2 class="big" data-l>CENTLE TRI CITY<br><em>AI-THON 2026.</em></h2>
+    <div class="event-card" data-l>
+      <div class="event-card__meta">
+        <span>TEAM-ORGANIZED EVENT</span>
+        <span>KITS WARANGAL COLLEGE</span>
+      </div>
+      <h3>Centle Tri City AI-thon 2026</h3>
+      <p>Contributed as part of the Centle team in organizing the Centle Tri City AI-thon 2026 at KITS Warangal College, collaborating with fellow team members to support event execution.</p>
+    </div>
+  </div>
+  <div class="events__creds">
+    <p class="eyebrow" data-l>Recognition &amp; credentials</p>
+    <h2 class="mid" data-l>ACHIEVEMENTS &amp;<br><em>CERTIFICATIONS.</em></h2>
+    <ul class="mini" id="achievements"></ul>
+  </div>
+</section>
+
+<section id="about" class="sec about">
+  <p class="eyebrow" data-l>04 / Behind the build</p>
+  <div class="about__top">
+    <h2 class="big" data-l>ENGINEERING ROOTS.<br>GEN AI <em>SYSTEMS.</em></h2>
+    <p class="muted" data-l>I'm Keshaboina Karthik, a Gen AI developer and Mechanical Engineering graduate (B.E. 2026) from Hyderabad, Telangana. I build web applications and AI-powered systems using Python, SQL, RAG workflows, and frontend web technologies.</p>
+  </div>
+  <div class="about__grid">
+    <div>
+      <h3 data-l>EDUCATION &amp; CREDENTIALS</h3>
+      <p class="tag" data-l>ACADEMIC &amp; INTERNSHIP</p>
+      <div class="edu" data-l><b>Vasavi College of Engineering</b><span>B.E., Mechanical Engineering · CGPA: 7.97 / 10</span><i>2022–26</i></div>
+      <div class="edu" data-l><b>Centle India</b><span>Gen AI Developer Intern</span><i>3 Months</i></div>
+      <p class="tag" data-l>CERTIFICATIONS</p>
+      <div class="edu" data-l><b>Python PCEP</b><span>Udemy</span><i>Certified</i></div>
+      <div class="edu" data-l><b>Oracle SQL</b><span>Great Learning</span><i>Certified</i></div>
+      <p class="tag" data-l>APPROACH</p>
+      <ol class="steps">
+        <li data-l><em>01</em><b>UNDERSTAND</b><span>Break down the problem from first principles and data flow.</span></li>
+        <li data-l><em>02</em><b>BUILD</b><span>Write modular code across retrieval pipelines, databases, and UI.</span></li>
+        <li data-l><em>03</em><b>REFINE</b><span>Tune retrieval, edge cases, and usability through testing.</span></li>
+      </ol>
+    </div>
+    <div>
+      <h3 data-l>SKILLS &amp; TOOLKIT</h3>
+      <div class="skill-groups" id="skillGroups"></div>
+    </div>
+    <blockquote data-l>
+      <span>“</span>
+      <p>Applying engineering clarity<br>and software craft<br><em>to practical AI<br>and web systems.</em></p>
+      <div class="sig-mark" aria-label="KKY monogram signature">
+        <svg width="34" height="34" viewBox="0 0 64 64" aria-hidden="true">
+          <rect width="64" height="64" rx="10" fill="rgba(11,12,22,0.45)"/>
+          <path d="M9 19v26M18.5 19L10 32M13 29.5L19 45" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="square"/>
+          <path d="M26.5 19v26M36 19L27.5 32M30.5 29.5L36.5 45" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="square"/>
+          <path d="M43 19l6.5 14L56 19M49.5 33v12" fill="none" stroke="#ffb7bc" stroke-width="4.4" stroke-linecap="square"/>
+        </svg>
+        <span class="sig-name">Keshaboina Karthik</span>
+      </div>
+    </blockquote>
+  </div>
+</section>
+
+<section id="journey" class="sec journey">
+  <p class="eyebrow" data-l>05 / The journey</p>
+  <h2 data-l>KEEP LEARNING. KEEP BUILDING.</h2>
+  <div class="journey__grid">
+    <ol class="time" id="time"></ol>
+    <div>
+      <p class="eyebrow" data-l>Snapshot</p>
+      <h2 class="mid" data-l>KEY<br><em>HIGHLIGHTS.</em></h2>
+      <ul class="mini" id="mini"></ul>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="sec contact">
+  <p class="eyebrow" data-l>06 / Get in touch</p>
+  <div class="contact__grid">
+    <div>
+      <h2 class="huge" data-l>LET'S WORK<br>TOGETHER<em>.</em></h2>
+      <p data-l>Looking for a Graduate Trainee or Gen AI Developer?<br>Let's connect and build something practical.</p>
+      <a class="start" href="mailto:keshaboinakarthikyadav05@gmail.com" data-l><i>↗</i> START A CONVERSATION</a>
+    </div>
+    <ul class="reach">
+      <li data-l><span>EMAIL</span><a href="mailto:keshaboinakarthikyadav05@gmail.com">keshaboinakarthikyadav05@gmail.com</a></li>
+      <li data-l><span>PHONE</span><a href="tel:+919908340540">+91 9908340540</a></li>
+      <li data-l><span>GITHUB</span><a href="https://github.com/keshaboinakarthikyadav05-sketch" target="_blank" rel="noopener noreferrer">github.com/keshaboinakarthikyadav05-sketch</a></li>
+      <li data-l><span>LINKEDIN</span><a href="https://www.linkedin.com/in/keshaboina-karthik-yadav-200510o" target="_blank" rel="noopener noreferrer">linkedin.com/in/keshaboina-karthik-yadav-200510o</a></li>
+      <li data-l><span>BASED IN</span>Hyderabad, Telangana</li>
+    </ul>
+    <div class="reel" data-l>
+      <small>KKY●</small>
+      <h3>WATCH THE<br><em>PAGE BUILD.</em></h3>
+      <button id="reelPlay" type="button" aria-label="Watch the page build">▶</button>
+    </div>
+  </div>
+  <form class="ask" id="ask">
+    <input name="msg" placeholder="Send a quick note via your email app" aria-label="Message to Keshaboina Karthik" data-l>
+    <button class="btn" type="submit" data-l>Send ↗</button>
+  </form>
+  <footer>
+    <a class="logo" href="#home" data-l aria-label="Back to top">
+      <svg class="logo__mark" width="26" height="26" viewBox="0 0 64 64" aria-hidden="true">
+        <rect width="64" height="64" rx="12" fill="#12131f"/>
+        <rect x="2" y="2" width="60" height="60" rx="10" fill="none" stroke="#ff4d57" stroke-opacity="0.65" stroke-width="2.5"/>
+        <path d="M9 19v26M18.5 19L10 32M13 29.5L19 45" fill="none" stroke="#f4f2f3" stroke-width="4.4" stroke-linecap="square"/>
+        <path d="M26.5 19v26M36 19L27.5 32M30.5 29.5L36.5 45" fill="none" stroke="#f4f2f3" stroke-width="4.4" stroke-linecap="square"/>
+        <path d="M43 19l6.5 14L56 19M49.5 33v12" fill="none" stroke="#ff4d57" stroke-width="4.4" stroke-linecap="square"/>
+      </svg>
+      <span>KKY<i></i></span>
+    </a>
+    <span class="muted small" data-l>© 2026 Keshaboina Karthik</span>
+  </footer>
+</section>
+</main>
+
+<svg width="0" height="0" aria-hidden="true"><symbol id="leaf" viewBox="0 0 40 80"><g fill="currentColor"><path d="M30 76C12 66 5 48 10 22l3 1C9 47 16 63 32 73z"/><ellipse cx="9" cy="20" rx="4" ry="10" transform="rotate(-8 9 20)"/><ellipse cx="6" cy="42" rx="4" ry="10" transform="rotate(-36 6 42)"/><ellipse cx="14" cy="62" rx="4" ry="10" transform="rotate(-62 14 62)"/><ellipse cx="20" cy="36" rx="4" ry="9" transform="rotate(30 20 36)"/><ellipse cx="25" cy="56" rx="4" ry="9" transform="rotate(22 25 56)"/></g></symbol></svg>
+
+<div id="stage" aria-hidden="true"></div>
+<div class="bar" id="bar" hidden role="group" aria-label="Build replay (scripted animation)" title="Scripted animation">
+  <span class="dots" id="dots"></span>
+  <span id="info">Scanning page…</span>
+  <span class="prog"><i id="prog"></i></span>
+  <button id="tour" class="on" type="button">Tour</button>
+  <button id="speed" type="button">1×</button>
+  <button id="sound" type="button" aria-label="Sound off">🔇</button>
+  <button id="replay" type="button" hidden>Replay</button>
+  <button id="close" type="button" aria-label="Skip the animation">✕</button>
+</div>
+
+<script src="main.js"></script>
+<script src="agents.js"></script>
+</body>
+</html>
