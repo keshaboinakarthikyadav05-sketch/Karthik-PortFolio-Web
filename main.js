@@ -11,7 +11,7 @@ const projects = [
     y: "Live Demo",
     art: art("#7a1f3d", "#151932", "MILK", "g1"),
     d: "A web application for managing milk billing and related customer transactions.",
-    tech: [],
+    tech: ["Python", "Flask", "PostgreSQL", "React", "TypeScript"],
     url: "https://bill-my-milk-frontend.vercel.app/",
   },
   {
@@ -29,7 +29,7 @@ const projects = [
     y: "Live Demo",
     art: art("#3b2a86", "#10162e", "CART", "g3"),
     d: "Deployed e-commerce web application with product browsing across fashion, mobiles, electronics, and laptops, designed to organise product information and support the shopping experience.",
-    tech: [],
+    tech: ["React", "TypeScript", "Flask", "PostgreSQL", "Razorpay"],
     url: "https://e-commerce-website-karthik-s-cart.vercel.app/",
   },
   {
@@ -38,8 +38,8 @@ const projects = [
     y: "Python OOP",
     art: art("#8a4b12", "#171422", "STOCK", "g4"),
     d: "Python inventory management application with user login and authentication, a central data layer for adding and tracking stock, automatic stock deduction on billing, and low-stock alerts across separate modules for authentication, inventory, billing, and database operations.",
-    tech: ["Python", "OOP", "Authentication"],
-    url: "",
+    tech: ["Python", "Flask", "SQLite", "Tkinter", "OOP"],
+    url: "https://github.com/keshaboinakarthikyadav05-sketch/Inventory_Control_System",
   },
 ];
 
